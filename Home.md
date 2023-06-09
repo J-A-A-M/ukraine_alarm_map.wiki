@@ -1,1 +1,1 @@
-Welcome to the ukraine_alarm_map wiki!
+Вітаю Вас в репозіторії проєкту JAAM :-)
