@@ -1,4 +1,4 @@
-{{https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/modulation1.gif}} {{https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/modulation2.gif}}
+{{https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/modulation1.gif}}{{https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/modulation2.gif}}{{https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/modulation3.gif}}
 
 **Модуляція **- це спеціальний режим підсвідки окремих зон мапи для привертання уваги до певних подій. 
 
