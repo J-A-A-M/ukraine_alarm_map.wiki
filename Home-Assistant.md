@@ -1,3 +1,3 @@
-![](https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/home-assistant.jpg)
+![](https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/home-assistant.png)
 
 Для інтеграції в Home Assistant потрібен вже налаштований mqtt-брокер, підключений до HA. Інтеграція створює потрібні топікі с даними в брокері. HA бачить мапу як окремий прилад розумного будинку і має можливість керувати мапою
