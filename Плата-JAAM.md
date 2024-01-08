@@ -17,10 +17,13 @@
 
 <img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-textolite.png" width="500"/>
 <img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-iso-textolite.png" width="500"/>
+<img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/back-textolite.png" width="500"/>
 
 ***
 
 Варіанти корпусів - креслення є в цьому репозіторії
+
+для pборки підходять гвинти m3-16 у витадку павного корпусу і m3-12 часткового
 
 <img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-base.png" width="500"/>
 <img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-iso-base.png" width="500"/>
