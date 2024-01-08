@@ -15,7 +15,20 @@
 Розміри - 17 на 25 см, плата має отвори для кріплення корпусу
 
 
+<img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-textolite.png" width="500"/>
+<img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-iso-textolite.png" width="500"/>
 
+***
 
-![](https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/jaam_front.jpg)
-![](https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/jamm_back.jpg)
+Варіанти корпусів - креслення є в цьому репозіторії
+
+<img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-base.png" width="500"/>
+<img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-iso-base.png" width="500"/>
+<img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-iso-mesh.png" width="500"/>
+<img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-without-3mm-mesh.png" width="500"/>
+
+***
+
+у випадку повного корпусу є можливість додати між шарами фронтальної сітки розсіювач світа з будь-якого матеріалу (я пробував офісний папір, фоамін, картон, повсть)
+
+<img src="https://github.com/v00g100skr/ukraine_alarm_map/blob/master/img/front-full.png" width="500"/>
