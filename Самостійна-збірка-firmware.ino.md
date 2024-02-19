@@ -2,44 +2,19 @@
 ### Також важливо мати актуальні board managers
 ### **https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_dev_index.json**
 ### **або шукати "esp32 by Espressif Systems" версіі 2.0.14**
-
-
-
 ***
-# ArduinoJson.h
-[репозіторій](https://github.com/bblanchon/ArduinoJson)
+Сторонні бібліотеки: 
+  - ESP Async WebServer 2.7.0
+  - Adafruit SSD1306 2.5.9
+  - home-assistant-integration 2.1.0
+  - NeoPixelBus 2.7.8
+  - NTPTime 1.2.1
+  - WiFiManager 2.0.16-rc.2
+  - AsyncTCP 1.1.4
+  - ArduinoJson 7.0.3
+  - ArduinoWebsockets 0.5.3
 
-бібліотека потрібна для роботи с json даними апі мапи
 
-копія останної на момент написання версії збежена в цьому репозіторіі в папці [/libs](https://github.com/v00g100skr/ukraine_alarm_map/tree/master/libs)
-***
-# WiFiManager.h
-[репозіторій](https://github.com/tzapu/WiFiManager)
-
-бібліотека потрібна для wifi і портала налаштувань
-
-копія останної на момент написання версії збежена в цьому репозіторіі в папці [/libs](https://github.com/v00g100skr/ukraine_alarm_map/tree/master/libs)
-***
-# NTPClient.h
-[репозіторій](https://github.com/arduino-libraries/NTPClient)
-
-бібліотека потрібна для оновлення часу
-
-копія останної на момент написання версії збежена в цьому репозіторіі в папці [/libs](https://github.com/v00g100skr/ukraine_alarm_map/tree/master/libs)
-***
-# ESPAsyncWebServer.h
-[репозіторій](https://github.com/me-no-dev/ESPAsyncWebServer)
-
-бібліотека потрібна для роботи вбудованого web-сервера керування налаштуваннями
-
-копія останної на момент написання версії збежена в цьому репозіторіі в папці [/libs](https://github.com/v00g100skr/ukraine_alarm_map/tree/master/libs)
-***
-# NeoPixelBus.h
-[репозіторій](https://github.com/Makuna/NeoPixelBus)
-
-бібліотека потрібна для роботи led-стрічкі
-
-копія останної на момент написання версії збежена в цьому репозіторіі в папці [/libs](https://github.com/v00g100skr/ukraine_alarm_map/tree/master/libs)
 ***
 # Adafruit_GFX_Library.h
 [репозіторій](https://github.com/adafruit/Adafruit-GFX-Library)
@@ -49,20 +24,6 @@
 _**ВАЖЛИВО**_: для підтримки кирилличного шрифту потрібна модіфікована версія . Можна взяти або збережену в нашому репозіторіі, або власноруч замінити файл glcdfont.c в папці з бібліотекою на [цей](https://github.com/v00g100skr/ukraine_alarm_map/blob/master/libs/glcdfont.c)
 
 копія останної на момент написання версії (з модіфікованим glcdfont.c) збежена в цьому репозіторіі в папці [/libs](https://github.com/v00g100skr/ukraine_alarm_map/tree/master/libs)
-***
-# Adafruit_SSD1306.h
-[репозіторій](https://github.com/adafruit/Adafruit_SSD1306)
-
-бібліотека потрібна для роботи дісплея
-
-копія останної на момент написання версії збежена в цьому репозіторіі в папці [/libs](https://github.com/v00g100skr/ukraine_alarm_map/tree/master/libs)
-***
-# ArduinoHA.h
-[репозіторій](https://github.com/dawidchyrzynski/arduino-home-assistant)
-
-бібліотека потрібна для Home Assistant
-
-копія останної на момент написання версії збежена в цьому репозіторіі в папці [/libs](https://github.com/v00g100skr/ukraine_alarm_map/tree/master/libs)
 ***
 # async.h
 [репозіторій](https://github.com/MatheusAlvesA/ArduinoAsync)
