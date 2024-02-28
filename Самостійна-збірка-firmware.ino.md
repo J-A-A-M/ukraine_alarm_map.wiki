@@ -13,6 +13,10 @@
   - AsyncTCP 1.1.4
   - ArduinoJson 7.0.3
   - ArduinoWebsockets 0.5.3
+  - BME280 3.0.0
+  - SHT2x 0.5.0
+  - SHT31 0.5.0
+  - BH1750 1.3.0
 
 
 ***
