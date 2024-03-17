@@ -22,7 +22,7 @@
 
 Buzzer | ESP32
 -- | --
-\- | 3.3V
+\- | GND
 \+ | GPIO 30
 
 <img src="https://github.com/v00g100skr/ukraine_alarm_map/assets/925166/86f82ee2-c43f-4557-ac22-3ba469c38f14" width=500>
