@@ -1,4 +1,4 @@
-<img src="https://github.com/user-attachments/assets/2f1d6394-4d71-46d2-9bd3-30aab781212f" width=700>
+<img src="https://github.com/user-attachments/assets/0d4c4383-4dcf-4bf3-81dc-f026a338a4d3" width=700>
 
 Текстолітова плата у формі мапи України
 
