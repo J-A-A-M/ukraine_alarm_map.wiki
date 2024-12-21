@@ -1,10 +1,25 @@
 <img src="https://github.com/user-attachments/assets/0d4c4383-4dcf-4bf3-81dc-f026a338a4d3" width=700>
 
 Текстолітова плата у формі мапи України
+### Варіанти корпусів
+
+<img src="https://github.com/user-attachments/assets/269bd519-1730-4905-95b4-60af647abc93" width=400>
+<img src="https://github.com/user-attachments/assets/f7dd8007-d874-45f4-acbe-468642966466" width=400>
+<img src="https://github.com/user-attachments/assets/0f3dd50d-8f98-42b7-b206-a7473facb34f" width=400>
+<img src="https://github.com/user-attachments/assets/b8fad4b7-234a-48f7-916c-4be439f36268" width=400>
+<img src="https://github.com/user-attachments/assets/85e1facf-90f5-48eb-acfb-5a3cdacbb71d" width=400>
+<img src="https://github.com/user-attachments/assets/07394162-dd4c-4be8-beea-cb07655a5a8e" width=400>
+<img src="https://github.com/user-attachments/assets/2c4442d0-1363-4f02-a165-ff17fa9bc690" width=400>
+<img src="https://github.com/user-attachments/assets/e9b27d84-4dcc-424e-97b9-760dddc1d4e6" width=400>
+<img src="https://github.com/user-attachments/assets/d2f3fe88-04f9-4258-8858-fcb705ef6af5" width=400>
+<img src="https://github.com/user-attachments/assets/6718011d-90ad-4dc5-8d73-ffdb94f185c9" width=400>
+<img src="https://github.com/user-attachments/assets/da80927d-3a00-44a3-a588-a34ec264b598" width=400>
+<img src="https://github.com/user-attachments/assets/2ffb9dc6-1545-4cc9-9f59-0fd9ee1c400e" width=400>
+<img src="https://github.com/user-attachments/assets/a5370621-48de-486f-81be-779d8390d625" width=400>
 
 ### Фронтальна частина
 
-<img src="https://github.com/user-attachments/assets/1cfe656d-22b0-426e-963e-7061e608cab4" width=500>
+<img src="https://github.com/user-attachments/assets/4d10ada7-4d02-4293-938f-72c71342030c" width=500>
 
 На фронтальній частині розміщено 124 LED типу WS2812B-2020. Кожна область та АР Крим містить від 2-ох до 6-ти LED, м. Київ - 1 LED. Дана схема розташування LED дозволяє створити ефект "повного зафарбування" кожного регіону за умови використання корпусу з відповідним розсіювачем
 
@@ -20,7 +35,8 @@
 
 ### Задня частина
 
-<img src="https://github.com/user-attachments/assets/99626c72-11c3-4760-8a99-a9d139b3e24c" width=500>
+<img src="https://github.com/user-attachments/assets/4b756b42-7088-4a20-bda4-ca04dca56fd5" width=500>
+
 
 Ззаду мапи України розташувались 44 LED фонової підсвітки. Це дозволяє зробити ambient light ефект позаду мапи для кращого візуального сповіщення про важливі події, як то вибухи, оголошення тривоги і т. ін.
 
